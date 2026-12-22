@@ -746,3 +746,22 @@ img,svg,video{max-width:100%}
  .wiz-opt{min-height:72px}
 }
 @media(prefers-reduced-motion:reduce){.wiz-step.active{animation:none}.wiz-progress i,.wiz-opt{transition:none}}
+
+/* Pricing (round8) */
+.price-row{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin:1.6rem 0 1rem}
+.price-card{background:#fff;border:1px solid var(--line);border-top:2px solid var(--gold2);padding:1.5rem 1.2rem;text-align:center;box-shadow:0 14px 36px rgba(30,43,36,.08)}
+.price-card-featured{background:var(--deep);border-color:var(--deep)}
+.price-card-featured .price-dur,.price-card-featured .price-note{color:#dcd3bd}
+.price-card-featured .price-amt{color:#f5efe1}
+.price-dur{text-transform:uppercase;letter-spacing:.22em;font-size:.72rem;font-weight:500;color:var(--gold);margin-bottom:.5rem}
+.price-amt{font-family:'Cormorant Garamond',Georgia,serif;font-size:2.4rem;font-weight:600;line-height:1;color:var(--deep)}
+.price-amt span{font-size:1rem;letter-spacing:.14em;color:var(--gold)}
+.price-note{font-size:.9rem;color:#55624f;margin-top:.5rem}
+.price-foot{font-size:.95rem;color:#55624f}
+.price-group{margin:2.2rem 0}
+.price-group h3{font-size:1.7rem;margin-bottom:.4rem}
+.price-group .price-group-lead{color:#55624f;margin-bottom:1rem}
+.article .price-table td:first-child{font-weight:500}
+.price-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin:2rem 0 1.4rem}
+@media(max-width:768px){.price-row,.price-strip{grid-template-columns:1fr;gap:.8rem}.price-card{padding:1.2rem 1rem}.price-amt{font-size:2.1rem}}
+@media(max-width:768px){.article .price-table{display:table;width:100%;font-size:.84rem}.article .price-table th,.article .price-table td{padding:.65rem .5rem}.article .price-table th{font-size:.68rem;letter-spacing:.04em}.article .price-table td:first-child{width:40%}}
