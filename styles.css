@@ -101,7 +101,7 @@ h1,h2,h3,.footer-logo,.booking-title{font-family:'Cormorant Garamond',Georgia,se
 .rel-body{display:flex;flex-direction:column;gap:.4rem;padding:1.3rem}
 .rel-body strong{font-family:'Cormorant Garamond',serif;font-size:1.3rem;color:var(--deep);line-height:1.25}
 .rel-body span{color:var(--gold);letter-spacing:.1em;text-transform:uppercase;font-size:.74rem;font-weight:500}
-.cta-band{background:linear-gradient(rgba(24,36,29,.93),rgba(24,36,29,.93)),url('https://luxury-massage-dubai.vercel.app/images/gallery-spa-lounge.jpg') center/cover;color:#ece5d4;text-align:center;padding:96px 0}
+.cta-band{background:linear-gradient(rgba(24,36,29,.93),rgba(24,36,29,.93)),url('/images/spa-dubai-marina.webp') center/cover;color:#ece5d4;text-align:center;padding:96px 0}
 .cta-band h2{color:#fff;font-size:clamp(2rem,4vw,3.2rem);margin-bottom:1rem}.cta-inner{max-width:780px}
 .cta-row{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;margin-top:2rem}
 .site-footer{background:#16211a;color:#cfc6ad;padding:80px 0 0}
@@ -219,7 +219,7 @@ body{font-size:1.08rem;line-height:1.85;letter-spacing:.01em}
 .faq-item summary{font-size:1.6rem;font-weight:500}
 .faq-item summary::after{font-size:1.4rem;color:var(--gold)}
 /* CTA band: full-bleed skyline, parallax on desktop */
-.cta-band{background:linear-gradient(rgba(18,28,22,.78),rgba(18,28,22,.86)),url('https://luxury-massage-dubai.vercel.app/images/areas-dubai-skyline.jpg') center/cover;color:#f2ead8;padding:clamp(8rem,13vw,12rem) 0}
+.cta-band{background:linear-gradient(rgba(18,28,22,.78),rgba(18,28,22,.86)),url('/images/spa-dubai-marina.webp') center/cover;color:#f2ead8;padding:clamp(8rem,13vw,12rem) 0}
 .cta-band h2{font-size:clamp(2.7rem,5.4vw,4.6rem);font-weight:500}
 @media(min-width:1024px) and (prefers-reduced-motion:no-preference){.cta-band{background-attachment:fixed}}
 /* Footer */
