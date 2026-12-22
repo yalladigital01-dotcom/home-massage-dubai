@@ -526,3 +526,146 @@ img,svg,video{max-width:100%}
 @media(prefers-reduced-motion:reduce){
  .mobile-menu,.menu-backdrop,.menu-btn span{transition:none}
 }
+
+/* ===== Round 5 (2026-12-23): LIGHT luxury hero, visibility first ===== */
+/* Header: solid cream always, dark text (no transparent-over-photo) */
+.site-header{margin-bottom:0;background:rgba(250,246,238,.96);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);box-shadow:0 6px 24px rgba(30,43,36,.06)}
+.site-header .logo{color:#1e2b24;text-shadow:none}
+.site-header .main-nav a{color:#22302a}
+.site-header.scrolled{background:rgba(250,246,238,.97)}
+.nav-wrap{padding-top:.85rem;padding-bottom:.85rem}
+.site-header.scrolled .nav-wrap{padding-top:.7rem;padding-bottom:.7rem}
+/* Hero: warm cream, photo visible on the right, dark text */
+.hero{background:#faf6ee;color:#22302a;min-height:0;display:block}
+.hero-media{position:absolute;top:0;right:0;bottom:0;left:52%;overflow:hidden}
+.hero-img{width:100%;height:100%;object-fit:cover;object-position:center 35%;animation:none;transform:none;color:transparent;font-size:0}
+.hero-shade{background:linear-gradient(90deg,#faf6ee 0%,rgba(250,246,238,.55) 14%,rgba(250,246,238,0) 34%),linear-gradient(0deg,rgba(250,246,238,.55),rgba(250,246,238,0) 26%)}
+.hero-pill{position:absolute;top:18px;z-index:3;background:rgba(30,43,36,.85);color:#f5efe1;border:1px solid rgba(201,168,106,.7);border-radius:999px;padding:7px 14px;font-size:10px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;white-space:nowrap}
+.hero-pill-brand{left:22px}
+.hero-pill-open{right:18px;color:#e3c98f}
+.scroll-cue{display:none}
+.hero-grid{position:relative;width:100%;padding:64px 32px 72px;gap:4rem;align-items:center}
+.hero-inner .hero-grid{padding-top:56px;padding-bottom:64px}
+.hero h1,.hero-inner h1{color:#1e2b24;text-shadow:none;font-size:clamp(2.9rem,5vw,4.3rem);line-height:1.08}
+.hero-inner h1{font-size:clamp(2.6rem,4.4vw,3.8rem)}
+.hero-sub{color:#43503f;font-size:1.12rem;line-height:1.75;text-shadow:none}
+.hero-sub-short{display:none}
+.hero-copy .eyebrow,.hero .eyebrow.light{color:#8a6a2f}
+.breadcrumb{color:#5a6b5f}.breadcrumb a{color:#1e2b24;font-weight:500}
+.hero-badges span{background:rgba(255,253,248,.92);border:1px solid #cbbfa5;color:#22302a;backdrop-filter:none}
+/* Booking / hero card: white, dark text, gold border */
+.booking-card,.hero-card{background:#fffdf8;backdrop-filter:none;border:1px solid #c9a86a;border-radius:18px;box-shadow:0 24px 54px rgba(30,43,36,.16);color:#22302a}
+.booking-card::before,.hero-card::before{inset:7px;border:1px solid rgba(176,141,76,.35);border-radius:12px}
+.booking-title{color:#1e2b24}
+.booking-card legend,.booking-card .field span{color:#5a6b5f;font-weight:600}
+.seg span{background:#fff;border:1px solid #cbbfa5;color:#22302a;border-radius:10px}
+.seg input:checked+span{background:linear-gradient(135deg,#a9823f,#7d5f24);border-color:#7d5f24;color:#fff}
+.seg input:focus-visible+span{outline:2px solid #8a6a2f;outline-offset:2px}
+.field select{background:#fff;color:#22302a;border:1px solid #cbbfa5;border-radius:10px}
+.booking-note{color:#5a6b5f}.booking-note a{color:#8a6a2f;font-weight:500}
+.hero-card-big{color:#1e2b24}
+.hero-card p{color:#43503f}
+.trust-bar{background:#fffdf8}
+.trust-grid{padding:1.7rem 32px}
+.trust-grid span{color:#5a6b5f}
+
+@media(max-width:1020px){
+ .hero-media{left:46%}
+}
+@media(max-width:768px){
+ /* Photo band on top, fully visible; content on cream below */
+ .hero{display:block;background:#faf6ee}
+ .hero-media{position:relative;top:auto;right:auto;bottom:auto;left:auto;height:215px}
+ .hero-img{object-position:center 32%}
+ .hero-shade{background:linear-gradient(180deg,rgba(250,246,238,0) 58%,rgba(250,246,238,.92) 100%)}
+ .hero-pill{top:12px;padding:6px 11px;font-size:9.5px;letter-spacing:.18em}
+ .hero-pill-brand{left:12px}.hero-pill-open{right:12px}
+ .hero-home .hero-grid,.hero-inner .hero-grid{padding:14px 16px 20px;gap:12px}
+ .hero-home .hero-copy .eyebrow{display:none}
+ .hero-home h1{font-size:2rem;line-height:1.12;color:#1e2b24;margin-bottom:6px}
+ .hero-home .hero-sub{display:none}
+ .hero-sub-short{display:block;font-size:.95rem;line-height:1.45;color:#43503f;margin:0}
+ .hero-home .hero-badges{display:none}
+ /* White compact booking card */
+ .booking-card,.hero-card{background:#fffdf8;border:1px solid #c9a86a;border-radius:16px;box-shadow:0 18px 42px rgba(30,43,36,.15);padding:14px 14px 12px}
+ .booking-card::before,.hero-card::before{inset:5px;border-radius:11px}
+ .booking-card .eyebrow,.hero-card .eyebrow{color:#8a6a2f;font-size:9.5px;letter-spacing:.28em;margin-bottom:2px}
+ .booking-title{font-size:1.35rem;color:#1e2b24;margin-bottom:10px}
+ .booking-card fieldset,.booking-card .field{margin-bottom:8px}
+ .booking-card legend,.booking-card .field span{color:#5a6b5f;font-size:10px;letter-spacing:.2em;margin-bottom:5px}
+ .seg{gap:8px}
+ .seg span{min-height:38px;height:38px;background:#fff;border:1px solid #cbbfa5;color:#22302a;font-size:.9rem;border-radius:9px}
+ .seg input:checked+span{background:linear-gradient(135deg,#a9823f,#7d5f24);border-color:#7d5f24;color:#fff}
+ .field select{height:40px;min-height:40px;background:#fff;color:#22302a;border:1px solid #cbbfa5;border-radius:9px;font-size:16px}
+ .booking-card .btn-block{height:46px;border-radius:11px;background:linear-gradient(135deg,#a9823f,#7d5f24);color:#fff}
+ .booking-note{color:#5a6b5f;font-size:11px;margin-top:7px}
+ .booking-note a{color:#8a6a2f}
+ .hero-card-big{color:#1e2b24;font-size:1.5rem}
+ .hero-card p{color:#43503f}
+ /* Inner heroes: same light treatment */
+ .hero-inner{min-height:0}
+ .hero-inner .hero-media{height:170px}
+ .hero-inner .hero-grid{padding:16px 16px 22px;gap:14px}
+ .breadcrumb{color:#5a6b5f;margin-bottom:8px}
+ .breadcrumb a{color:#1e2b24}
+ .hero-inner .hero-copy .eyebrow{color:#8a6a2f;font-size:10px;letter-spacing:.28em;margin-bottom:6px}
+ .hero-inner h1{font-size:2rem;line-height:1.12;color:#1e2b24;margin-bottom:8px;text-shadow:none}
+ .hero-inner .hero-sub{color:#43503f;font-size:.95rem;line-height:1.55;text-shadow:none}
+ .hero-inner .hero-badges{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+ .hero-inner .hero-badges span{display:inline-block;background:#fff;border:1px solid #cbbfa5;color:#22302a;padding:5px 10px;font-size:.6rem;letter-spacing:.12em;border-radius:999px;white-space:nowrap}
+ .hero-inner .hero-badges span:nth-child(2){display:inline-block}
+ .hero-inner .hero-badges span+span::before{content:none;margin:0}
+ /* Trust bar compact, not awkwardly cut */
+ .trust-grid{padding:1.1rem 16px;gap:.9rem 1rem}
+ .trust-grid strong{font-size:1.15rem}
+ .trust-grid span{font-size:.6rem;color:#5a6b5f}
+}
+@media(max-width:375px){
+ .hero-media{height:165px}
+ .hero-inner .hero-media{height:145px}
+ .hero-home .hero-grid{padding:12px 14px 16px;gap:10px}
+ .hero-home h1{font-size:1.78rem;margin-bottom:5px}
+ .hero-sub-short{font-size:.9rem;line-height:1.4}
+ .booking-card,.hero-card{padding:12px 12px 10px}
+ .booking-title{margin-bottom:8px}
+ .booking-card fieldset,.booking-card .field{margin-bottom:7px}
+ .seg span{min-height:36px;height:36px}
+ .field select{height:38px;min-height:38px}
+ .booking-card .btn-block{height:44px}
+ .hero-inner h1{font-size:1.85rem}
+}
+
+/* Round 5 tightening after screenshot check */
+.hero-img{font-size:0;color:transparent}
+@media(min-width:769px){
+ .offer-bar{padding:.45rem 1rem}
+ .site-header .logo{font-size:1.55rem}
+ .nav-wrap{padding-top:.7rem;padding-bottom:.7rem}
+ .nav-wrap .btn{padding:.6rem 1.3rem}
+ .hero-pill-brand{display:none}
+ .hero-grid{padding:44px 32px 52px;gap:3.5rem}
+ .hero-inner .hero-grid{padding-top:42px;padding-bottom:48px}
+ .hero h1{font-size:clamp(2.7rem,4.4vw,3.9rem);margin-bottom:1.1rem}
+ .booking-card,.hero-card{padding:1.9rem 2rem}
+ .booking-title{font-size:2.05rem;margin-bottom:.9rem}
+ .booking-card fieldset,.booking-card .field{margin-bottom:.85rem}
+ .booking-card legend,.booking-card .field span{margin-bottom:.45rem}
+ .seg span{padding:.62rem .4rem}
+ .field select{padding:.68rem .8rem}
+ .booking-card .btn-block{padding:.9rem 1rem}
+ .booking-note{margin-top:.75rem}
+}
+@media(max-width:768px){
+ .nav-wrap{min-height:0;padding-top:6px;padding-bottom:6px}
+ .site-header.scrolled .nav-wrap{padding-top:6px;padding-bottom:6px}
+ .site-header .logo{font-size:1.08rem}
+ .menu-btn{width:38px;height:38px;min-width:38px}
+ .hero-media{height:202px}
+ .hero-inner .hero-media{height:162px}
+}
+@media(max-width:375px){
+ .hero-media{height:156px}
+ .hero-inner .hero-media{height:138px}
+}
+.hero-card .btn-outline-light{border-color:#a9823f;color:#1e2b24;background:#fff}
+.hero-card .btn-outline-light:hover{background:#faf6ee}
