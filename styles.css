@@ -669,3 +669,80 @@ img,svg,video{max-width:100%}
 }
 .hero-card .btn-outline-light{border-color:#a9823f;color:#1e2b24;background:#fff}
 .hero-card .btn-outline-light:hover{background:#faf6ee}
+
+/* ===== Round 6 (2026-12-23): step-by-step booking wizard, every page ===== */
+.wiz{position:relative;text-align:left}
+.wiz-head{display:flex;justify-content:space-between;align-items:flex-start;gap:1rem}
+.wiz-head .eyebrow{margin-bottom:.35rem}
+.wiz-head .booking-title{margin-bottom:0}
+.wiz-count{flex:none;font-size:.72rem;font-weight:600;letter-spacing:.14em;color:#8a6a2f;background:#faf3e3;border:1px solid #e2d7c3;border-radius:999px;padding:.32rem .7rem;margin-top:.2rem}
+.wiz-progress{height:5px;background:#eee4d0;border-radius:99px;overflow:hidden;margin:.95rem 0 .35rem}
+.wiz-progress i{display:block;height:100%;width:25%;border-radius:99px;background:linear-gradient(90deg,#c9a86a,#a9823f);transition:width .45s cubic-bezier(.22,1,.36,1)}
+.wiz-live{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.wiz-body{position:relative;min-height:176px}
+.wiz-step{display:none}
+.wiz-step.active{display:block;animation:wizIn .38s cubic-bezier(.22,1,.36,1)}
+@keyframes wizIn{from{opacity:0;transform:translateX(16px)}to{opacity:1;transform:none}}
+.wiz-q{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.55rem;font-weight:600;color:#1e2b24;line-height:1.15;margin:.55rem 0 .85rem;outline:none}
+.wiz-opts{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+.wiz-opts.three{grid-template-columns:repeat(3,1fr)}
+.wiz-opt{appearance:none;font-family:inherit;cursor:pointer;text-align:left;background:#fff;border:1.5px solid #d8c9a8;border-radius:14px;padding:1rem .95rem;min-height:82px;display:flex;flex-direction:column;justify-content:center;gap:.18rem;transition:border-color .2s,background .2s,transform .2s,box-shadow .2s;position:relative;z-index:1}
+.wiz-opt strong{font-size:1rem;font-weight:600;color:#1e2b24;line-height:1.25}
+.wiz-opt span{font-size:.8rem;color:#5a6b5f;line-height:1.3}
+.wiz-opt:hover{border-color:#a9823f;transform:translateY(-2px);box-shadow:0 12px 26px rgba(30,43,36,.12)}
+.wiz-opt:focus-visible{outline:2px solid #8a6a2f;outline-offset:2px}
+.wiz-opt.selected{background:linear-gradient(145deg,#a9823f,#7d5f24);border-color:#7d5f24;box-shadow:0 14px 30px rgba(125,95,36,.32)}
+.wiz-opt.selected strong{color:#fff}
+.wiz-opt.selected span{color:#f3e7cf}
+.wiz-opt.selected::after{content:'✓';position:absolute;top:.55rem;right:.7rem;color:#fff;font-size:.85rem;font-weight:700}
+.wiz-select-wrap{display:block}
+.wiz-select-label{display:block;font-size:.72rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#5a6b5f;margin-bottom:.5rem}
+.wiz-area{width:100%;height:56px;padding:0 .95rem;font-family:inherit;font-size:16px;color:#22302a;background:#fff;border:1.5px solid #d8c9a8;border-radius:14px;cursor:pointer;position:relative;z-index:1}
+.wiz-area:focus-visible{outline:2px solid #8a6a2f;outline-offset:2px;border-color:#a9823f}
+.wiz-hint{font-size:.88rem;color:#5a6b5f;margin-top:.7rem;line-height:1.45}
+.wiz-rows{display:grid;gap:.42rem;margin-bottom:.85rem}
+.wiz-rows>div{display:flex;align-items:center;gap:.7rem;background:#faf6ee;border:1px solid #e8dcc4;border-radius:11px;padding:.48rem .8rem}
+.wiz-rows dt{flex:none;width:74px;font-size:.68rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#8a6a2f}
+.wiz-rows dd{flex:1;font-size:.95rem;font-weight:500;color:#1e2b24;line-height:1.3}
+.wiz-edit{appearance:none;border:0;background:none;font-family:inherit;font-size:.8rem;font-weight:600;color:#8a6a2f;cursor:pointer;padding:.25rem .1rem;text-decoration:underline;text-underline-offset:3px;position:relative;z-index:1}
+.wiz-confirm{border-radius:12px;position:relative;z-index:1}
+.wiz-foot{display:flex;align-items:center;gap:1rem;margin-top:.85rem;min-height:34px}
+.wiz-back{appearance:none;flex:none;font-family:inherit;font-size:.88rem;font-weight:600;color:#1e2b24;background:#fff;border:1.5px solid #d8c9a8;border-radius:999px;padding:.48rem 1.05rem;cursor:pointer;transition:border-color .2s,background .2s;position:relative;z-index:1}
+.wiz-back:hover{border-color:#a9823f;background:#faf6ee}
+.wiz-back:focus-visible{outline:2px solid #8a6a2f;outline-offset:2px}
+.wiz-foot .booking-note{flex:1;margin:0;text-align:right}
+@media(min-width:769px){
+ .wiz-body{min-height:182px}
+ .wiz-opt{min-height:96px;padding:1.05rem 1rem}
+ .wiz-opts.three .wiz-opt{padding:1rem .8rem}
+}
+@media(max-width:768px){
+ .wiz .booking-title{font-size:1.3rem}
+ .wiz-head .eyebrow{font-size:9px;letter-spacing:.26em;margin-bottom:2px}
+ .wiz-progress{margin:.7rem 0 .2rem}
+ .wiz-body{min-height:134px}
+ .wiz-q{font-size:1.35rem;margin:.45rem 0 .65rem}
+ .wiz-opts{gap:.55rem}
+ .wiz-opt{min-height:76px;padding:.75rem .8rem;border-radius:12px}
+ .wiz-opt strong{font-size:.95rem}
+ .wiz-opt span{font-size:.75rem}
+ .wiz-opts.three .wiz-opt{padding:.7rem .55rem}
+ .wiz-opts.three .wiz-opt strong{font-size:.9rem}
+ .wiz-area{height:52px;border-radius:12px}
+ .wiz-rows{gap:.35rem;margin-bottom:.7rem}
+ .wiz-rows>div{padding:.34rem .7rem}
+ .wiz-rows dt{width:66px}
+ .wiz-rows dd{font-size:.9rem}
+ .wiz-foot{margin-top:.65rem;min-height:32px}
+ .wiz-foot .booking-note{font-size:10.5px;line-height:1.4}
+ .wiz-back{padding:.42rem .9rem;font-size:.84rem}
+ /* inner hero: keep wizard in first screen */
+ .hero-inner .hero-media{height:138px}
+ .hero-inner .hero-badges{margin-top:9px}
+}
+@media(max-width:375px){
+ .hero-inner .hero-media{height:122px}
+ .wiz-body{min-height:128px}
+ .wiz-opt{min-height:72px}
+}
+@media(prefers-reduced-motion:reduce){.wiz-step.active{animation:none}.wiz-progress i,.wiz-opt{transition:none}}
