@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://home-massage-dubai.vercel.app/</loc></url>
-  <url><loc>https://home-massage-dubai.vercel.app/male-therapist-massage-dubai/</loc></url>
-  <url><loc>https://home-massage-dubai.vercel.app/lymphatic-drainage-massage-dubai/</loc></url>
-  <url><loc>https://home-massage-dubai.vercel.app/massage-jlt/</loc></url>
-  <url><loc>https://home-massage-dubai.vercel.app/massage-dubai-marina/</loc></url>
-  <url><loc>https://home-massage-dubai.vercel.app/massage-business-bay/</loc></url>
-  <url><loc>https://home-massage-dubai.vercel.app/spa-marina-dubai/</loc></url>
-  <url><loc>https://home-massage-dubai.vercel.app/massage-jbr/</loc></url>
-  <url><loc>https://home-massage-dubai.vercel.app/massage-al-barsha/</loc></url>
-  <url><loc>https://home-massage-dubai.vercel.app/ladies-massage-dubai/</loc></url>
-  <url><loc>https://home-massage-dubai.vercel.app/pregnancy-massage-dubai/</loc></url>
-  <url><loc>https://home-massage-dubai.vercel.app/prices/</loc></url>
-  <url><loc>https://home-massage-dubai.vercel.app/book/</loc></url>
-  <url><loc>https://home-massage-dubai.vercel.app/faq/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<url><loc>https://home-massage-dubai.vercel.app/</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq><priority>1.0</priority><image:image><image:loc>https://luxury-massage-dubai.vercel.app/images/hero-mobile-head-massage.jpg</image:loc></image:image></url>
+<url><loc>https://home-massage-dubai.vercel.app/male-therapist-massage-dubai/</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq><priority>0.8</priority><image:image><image:loc>https://luxury-massage-dubai.vercel.app/images/service-deep-pressure.jpg</image:loc></image:image></url>
+<url><loc>https://home-massage-dubai.vercel.app/lymphatic-drainage-massage-dubai/</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq><priority>0.8</priority><image:image><image:loc>https://luxury-massage-dubai.vercel.app/images/service-oil-massage.jpg</image:loc></image:image></url>
+<url><loc>https://home-massage-dubai.vercel.app/massage-jlt/</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq><priority>0.8</priority><image:image><image:loc>https://luxury-massage-dubai.vercel.app/images/areas-dubai-skyline.jpg</image:loc></image:image></url>
+<url><loc>https://home-massage-dubai.vercel.app/massage-dubai-marina/</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq><priority>0.8</priority><image:image><image:loc>https://luxury-massage-dubai.vercel.app/images/faq-dubai-coast.jpg</image:loc></image:image></url>
+<url><loc>https://home-massage-dubai.vercel.app/massage-business-bay/</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq><priority>0.8</priority><image:image><image:loc>https://luxury-massage-dubai.vercel.app/images/gallery-spa-lounge.jpg</image:loc></image:image></url>
+<url><loc>https://home-massage-dubai.vercel.app/spa-marina-dubai/</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq><priority>0.8</priority><image:image><image:loc>https://luxury-massage-dubai.vercel.app/images/gallery-spa-bath.jpg</image:loc></image:image></url>
+<url><loc>https://home-massage-dubai.vercel.app/massage-jbr/</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq><priority>0.8</priority><image:image><image:loc>https://luxury-massage-dubai.vercel.app/images/gallery-bath-view.jpg</image:loc></image:image></url>
+<url><loc>https://home-massage-dubai.vercel.app/massage-al-barsha/</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq><priority>0.8</priority><image:image><image:loc>https://luxury-massage-dubai.vercel.app/images/gallery-towel-flowers.jpg</image:loc></image:image></url>
+<url><loc>https://home-massage-dubai.vercel.app/ladies-massage-dubai/</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq><priority>0.8</priority><image:image><image:loc>https://luxury-massage-dubai.vercel.app/images/service-aromatherapy-oil.jpg</image:loc></image:image></url>
+<url><loc>https://home-massage-dubai.vercel.app/pregnancy-massage-dubai/</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq><priority>0.8</priority><image:image><image:loc>https://luxury-massage-dubai.vercel.app/images/gallery-candles-towel.jpg</image:loc></image:image></url>
+<url><loc>https://home-massage-dubai.vercel.app/prices/</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq><priority>0.8</priority><image:image><image:loc>https://luxury-massage-dubai.vercel.app/images/why-massage-oils.jpg</image:loc></image:image></url>
+<url><loc>https://home-massage-dubai.vercel.app/book/</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq><priority>0.8</priority><image:image><image:loc>https://luxury-massage-dubai.vercel.app/images/how-it-works-massage.jpg</image:loc></image:image></url>
+<url><loc>https://home-massage-dubai.vercel.app/faq/</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq><priority>0.8</priority><image:image><image:loc>https://luxury-massage-dubai.vercel.app/images/faq-dubai-coast.jpg</image:loc></image:image></url>
 </urlset>
