@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://home-massage-dubai.vercel.app/sitemap.xml
+Sitemap: https://uaehomemassage.com/sitemap.xml
