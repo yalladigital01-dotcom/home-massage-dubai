@@ -765,3 +765,90 @@ img,svg,video{max-width:100%}
 .price-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin:2rem 0 1.4rem}
 @media(max-width:768px){.price-row,.price-strip{grid-template-columns:1fr;gap:.8rem}.price-card{padding:1.2rem 1rem}.price-amt{font-size:2.1rem}}
 @media(max-width:768px){.article .price-table{display:table;width:100%;font-size:.84rem}.article .price-table th,.article .price-table td{padding:.65rem .5rem}.article .price-table th{font-size:.68rem;letter-spacing:.04em}.article .price-table td:first-child{width:40%}}
+
+/* ===== Luxury pricing page (round9): table at top, clear ===== */
+.prices-hero .hero-grid{grid-template-columns:1fr;justify-items:center;text-align:center;padding-top:150px;padding-bottom:80px}
+.prices-hero .hero-copy{max-width:760px}
+.prices-hero .hero-badges{justify-content:center}
+.prices-hero .breadcrumb{justify-content:center}
+.lux-pricing{background:linear-gradient(180deg,#f6efe1 0%,var(--cream) 340px);padding:64px 0 30px}
+.lux-pricing-title{font-size:clamp(2rem,4vw,2.9rem);text-align:center;margin-bottom:1.6rem}
+.lux-offer{display:flex;align-items:center;gap:1.1rem;max-width:860px;margin:0 auto 2.2rem;background:linear-gradient(135deg,#26342b,#1a261f);border:1px solid rgba(201,168,106,.6);border-radius:16px;padding:1rem 1.4rem;box-shadow:0 22px 48px rgba(18,28,22,.25)}
+.lux-offer p{color:#f3ecdc;font-size:.98rem;line-height:1.55;margin:0}
+.lux-offer strong{color:#e3c98f}
+.lux-offer-badge{flex:none;font-family:'Cormorant Garamond',Georgia,serif;font-size:1.5rem;font-weight:700;color:#1e2b24;background:linear-gradient(135deg,#e3c98f,#c9a86a);border-radius:12px;padding:.45rem .9rem;line-height:1;white-space:nowrap}
+.lux-durations{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;max-width:980px;margin:0 auto 1.6rem;align-items:stretch}
+.lux-dur{position:relative;background:#fff;border:1px solid var(--line);border-top:3px solid var(--gold2);border-radius:18px;padding:1.9rem 1.4rem 1.6rem;text-align:center;box-shadow:0 18px 44px rgba(30,43,36,.10)}
+.lux-dur-featured{background:linear-gradient(165deg,#2c3d33,#1a261f);border-color:rgba(201,168,106,.65);box-shadow:0 30px 64px rgba(18,28,22,.32);transform:translateY(-10px)}
+.lux-dur-tag{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:linear-gradient(135deg,#e3c98f,#a9823f);color:#fff;font-size:.66rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;padding:.38rem 1rem;border-radius:999px;white-space:nowrap}
+.lux-dur-min{text-transform:uppercase;letter-spacing:.26em;font-size:.74rem;font-weight:600;color:var(--gold);margin-bottom:.35rem}
+.lux-dur-featured .lux-dur-min{color:#e3c98f}
+.lux-dur-from{font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;color:#8a9784;margin:0}
+.lux-dur-featured .lux-dur-from{color:#b9c4ae}
+.lux-dur-amt{font-family:'Cormorant Garamond',Georgia,serif;font-size:3.4rem;font-weight:700;line-height:1.05;color:var(--deep);margin:.1rem 0 .6rem}
+.lux-dur-amt span{font-size:1.05rem;letter-spacing:.16em;color:var(--gold);font-weight:600}
+.lux-dur-featured .lux-dur-amt{color:#f5efe1}
+.lux-dur-featured .lux-dur-amt span{color:#e3c98f}
+.lux-dur-note{font-size:.94rem;color:#55624f;line-height:1.55;margin:0}
+.lux-dur-featured .lux-dur-note{color:#dcd3bd}
+.lux-included{display:flex;flex-wrap:wrap;justify-content:center;gap:.55rem;max-width:980px;margin:0 auto 2.6rem}
+.lux-included span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.45rem 1.05rem;font-size:.86rem;font-weight:500;color:var(--deep)}
+.lux-included span::before{content:'✓ ';color:var(--gold);font-weight:700}
+.lux-pricing .price-group{max-width:980px;margin:0 auto 2rem;background:#fff;border:1px solid var(--line);border-radius:18px;padding:1.7rem 1.8rem 1.2rem;box-shadow:0 18px 44px rgba(30,43,36,.08)}
+.lux-pricing .price-group h3{font-size:1.85rem;margin-bottom:.25rem}
+.lux-pricing .price-group-lead{margin-bottom:1.1rem}
+.lux-pricing .price-table{width:100%;border-collapse:collapse}
+.lux-pricing .price-table th{background:var(--deep);color:#f0e6cf;text-align:left;padding:.8rem 1rem;letter-spacing:.08em;text-transform:uppercase;font-size:.76rem;font-weight:600}
+.lux-pricing .price-table th:first-child{border-radius:10px 0 0 0}
+.lux-pricing .price-table th:last-child{border-radius:0 10px 0 0}
+.lux-pricing .price-table td{padding:.85rem 1rem;border-top:1px solid var(--line);color:#3c4a3a;font-size:1.02rem;white-space:nowrap}
+.lux-pricing .price-table td:first-child{font-weight:500;color:var(--deep);white-space:normal}
+.lux-pricing .price-table td:not(:first-child){font-family:'Cormorant Garamond',Georgia,serif;font-size:1.35rem;font-weight:700;color:var(--deep)}
+.lux-pricing .price-table tr:nth-child(even) td{background:#faf6ee}
+.lux-pricing .price-table a{color:var(--deep);text-decoration:underline;text-decoration-color:rgba(169,130,63,.5);text-underline-offset:3px}
+.lux-pricing>p,.lux-pricing .wrap>p:last-child{max-width:980px;margin:0 auto 1rem;color:#43503f}
+.lux-book{background:var(--cream2);padding:64px 0 72px;border-top:1px solid var(--line)}
+.lux-book-inner{max-width:680px}
+.lux-book .booking-card{margin-top:.5rem}
+@media(max-width:768px){
+ .prices-hero .hero-grid{padding:26px 16px 22px;gap:0}
+ .prices-hero .hero-media{height:120px}
+ .lux-pricing{padding:34px 0 16px}
+ .lux-pricing-title{font-size:1.85rem;margin-bottom:1.1rem}
+ .lux-offer{gap:.8rem;padding:.85rem 1rem;border-radius:14px;margin-bottom:1.5rem}
+ .lux-offer p{font-size:.88rem}
+ .lux-offer-badge{font-size:1.2rem;padding:.4rem .65rem}
+ .lux-durations{grid-template-columns:repeat(3,1fr);gap:.55rem;margin-bottom:1.1rem}
+ .lux-dur{padding:1.05rem .45rem .9rem;border-radius:14px}
+ .lux-dur-featured{transform:translateY(-6px)}
+ .lux-dur-tag{font-size:.54rem;letter-spacing:.14em;padding:.3rem .6rem;top:-10px}
+ .lux-dur-min{font-size:.6rem;letter-spacing:.14em}
+ .lux-dur-from{font-size:.68rem}
+ .lux-dur-amt{font-size:1.85rem}
+ .lux-dur-amt span{display:block;font-size:.68rem;letter-spacing:.2em}
+ .lux-dur-note{display:none}
+ .lux-included{gap:.4rem;margin-bottom:1.6rem}
+ .lux-included span{font-size:.76rem;padding:.35rem .7rem}
+ .lux-pricing .price-group{padding:1.15rem .9rem .7rem;border-radius:14px;margin-bottom:1.2rem}
+ .lux-pricing .price-group h3{font-size:1.45rem}
+ .lux-pricing .price-group-lead{font-size:.9rem;margin-bottom:.8rem}
+ .lux-pricing .price-table th{padding:.55rem .45rem;font-size:.64rem;letter-spacing:.03em}
+ .lux-pricing .price-table td{padding:.6rem .45rem;font-size:.86rem}
+ .lux-pricing .price-table td:not(:first-child){font-size:1.08rem}
+ .lux-pricing .price-table td:first-child{width:38%}
+ .lux-book{padding:44px 0 52px}
+}
+/* round9 hero compress: pricing in first screen */
+.prices-hero .hero-grid{padding-top:84px;padding-bottom:56px}
+@media(max-width:768px){
+ .prices-hero .hero-media{height:64px}
+ .prices-hero .hero-grid{padding:18px 16px 20px}
+ .prices-hero .breadcrumb{margin-bottom:6px}
+ .prices-hero .eyebrow{margin-bottom:6px}
+ .prices-hero h1{font-size:2rem;margin-bottom:8px}
+ .prices-hero .hero-sub{font-size:.92rem;line-height:1.5}
+ .prices-hero .hero-badges{display:flex;flex-wrap:nowrap;gap:6px;margin-top:12px;justify-content:center}
+ .prices-hero .hero-badges span{font-size:.58rem;letter-spacing:.08em;padding:.4rem .6rem;white-space:nowrap}
+ .lux-pricing{padding-top:26px}
+ .lux-pricing-title{font-size:1.65rem;margin-bottom:.9rem}
+}
