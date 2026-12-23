@@ -24,6 +24,23 @@
 
 <link rel="stylesheet" href="/styles.css?v=11">
 
+<!-- Google Ads conversion tracking (WhatsApp clicks) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18376331658"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'AW-18376331658');
+gtag('config', 'AW-18572651113');
+document.addEventListener('click', function(e){
+  if (e.__waConvFired) return;
+  var a = e.target && e.target.closest ? e.target.closest('a[href*="wa.me/"]') : null;
+  if (!a) return;
+  e.__waConvFired = true;
+  gtag('event', 'conversion', {'send_to': 'AW-18376331658/jWB9CIi_hvQcEIqjwrpE'});
+  gtag('event', 'conversion', {'send_to': 'AW-18572651113/-vbQCK_k6LcdEOnUkJhF'});
+});
+</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -65,7 +82,7 @@
 <h2>Confidentiality</h2>
 <p>Booking details are kept confidential. Your details are used to arrange your session and for nothing else.</p>
 <h2>Cookies and analytics</h2>
-<p>This website is a static site. It does not run advertising trackers. Fonts are loaded from Google Fonts, which may receive your IP address as part of serving font files.</p>
+<p>We use Google Ads conversion measurement: when you arrive from a Google ad and tap a WhatsApp booking link, Google may set cookies to record that the ad led to a booking enquiry, so we can measure which ads work. Fonts are loaded from Google Fonts, which may receive your IP address as part of serving font files. You can block or delete cookies in your browser settings at any time.</p>
 <h2>Your choices</h2>
 <p>You can ask us at any time to correct or delete the personal information we hold about you by messaging us on <a href="https://wa.me/966544829314" rel="noopener">WhatsApp +966 54 482 9314</a>.</p>
 <h2>Contact</h2>
