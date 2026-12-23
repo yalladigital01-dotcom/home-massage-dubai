@@ -4,28 +4,59 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Aura Bliss Spa — Booking Form</title>
-<meta name="description" content="Book a home massage in Dubai. Fill in the short form and confirm on WhatsApp.">
+<meta name="description" content="Book a luxury home massage in Dubai. Fill in the short form and we will contact you on WhatsApp.">
 <meta name="robots" content="noindex, follow">
 <link rel="canonical" href="https://uaehomemassage.com/booking/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box}
-body{margin:0;padding:24px 14px 48px;background:#f3efe7;font-family:Arial,Helvetica,sans-serif;color:#202124;font-size:16px;line-height:1.45}
-.card{max-width:640px;margin:0 auto;background:#fff;border:1px solid #dadce0;border-top:10px solid #1e2b24;border-radius:8px;padding:28px 28px 32px}
-h1{font-size:26px;margin:0 0 8px;font-weight:600}
-.sub{margin:0 0 8px;color:#5f6368;font-size:14px}
-.req{color:#d93025}
-fieldset{border:0;border-top:1px solid #e8eaed;margin:22px 0 0;padding:20px 0 0}
-legend,.q{font-size:16px;font-weight:600;padding:0;margin:0 0 12px}
-label.opt{display:flex;align-items:center;gap:10px;padding:8px 0;cursor:pointer;font-size:15px}
-input[type=radio]{width:18px;height:18px;accent-color:#1e2b24;flex:none}
-select,input[type=tel]{width:100%;max-width:420px;padding:11px 12px;font-size:16px;border:1px solid #dadce0;border-radius:6px;background:#fff;color:#202124}
-select:focus,input[type=tel]:focus{outline:2px solid #1e2b24;outline-offset:0;border-color:#1e2b24}
-.err{display:none;color:#d93025;font-size:14px;margin:10px 0 0}
+:root{--gold:#b8912f;--gold-2:#d4af5a;--ink:#1e2b24;--cream:#f7f1e3;--muted:#7a7263}
+body{margin:0;padding:26px 14px 44px;min-height:100vh;font-family:'Jost',Arial,sans-serif;color:var(--ink);font-size:16px;line-height:1.45;
+background:radial-gradient(900px 500px at 50% -120px,#fff8e9 0%,transparent 60%),linear-gradient(180deg,#f9f3e6 0%,#f1e7d0 100%)}
+.card{max-width:620px;margin:0 auto;background:linear-gradient(180deg,#fffdf8,#fffaf0);border:1px solid #e3cf9e;border-radius:22px;overflow:hidden;
+box-shadow:0 24px 60px rgba(120,90,20,.18),0 4px 14px rgba(120,90,20,.10)}
+.strip{position:relative;height:132px}
+.strip img{width:100%;height:100%;object-fit:cover;display:block}
+.strip::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,43,36,.05),rgba(30,43,36,.45))}
+.strip .brand{position:absolute;left:0;right:0;bottom:12px;z-index:1;text-align:center;color:#fff}
+.brand .name{font-family:'Cormorant Garamond',serif;font-size:30px;font-weight:700;letter-spacing:.04em;line-height:1;text-shadow:0 2px 12px rgba(0,0,0,.45)}
+.brand .tag{font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:#f3dfae;margin-top:4px}
+.body{padding:22px 30px 30px}
+h1{font-family:'Cormorant Garamond',serif;font-size:30px;font-weight:700;text-align:center;margin:0;color:var(--ink)}
+.rule{width:64px;height:2px;margin:10px auto 12px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.sub{margin:0;text-align:center;color:var(--muted);font-size:14.5px;font-weight:300}
+fieldset{border:0;margin:20px 0 0;padding:0}
+legend,.q{font-size:13px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#8a6d1f;padding:0;margin:0 0 10px}
+.req{color:var(--gold)}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.opts.three{grid-template-columns:1fr 1fr 1fr}
+.opt{position:relative}
+.opt input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.opt span{display:block;text-align:center;padding:12px 8px;border:1px solid #e0d2ac;border-radius:999px;background:#fffdf6;font-size:15px;font-weight:500;color:#4c4636;transition:all .18s ease}
+.opt:hover span{border-color:var(--gold-2)}
+.opt input:checked+span{background:linear-gradient(135deg,#c9a227,#a97f1e);border-color:#a97f1e;color:#fff;box-shadow:0 8px 20px rgba(169,127,30,.35)}
+.opt input:focus-visible+span{outline:2px solid var(--gold);outline-offset:2px}
+select,input[type=tel]{width:100%;padding:13px 16px;font-family:inherit;font-size:16px;color:var(--ink);background:#fffdf6;border:1px solid #e0d2ac;border-radius:14px;appearance:none}
+select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23b8912f' stroke-width='2'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center}
+select:focus,input[type=tel]:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(184,145,47,.18)}
+.err{display:none;color:#b3261e;font-size:13.5px;margin:8px 2px 0}
 .err.show{display:block}
-button{margin-top:28px;background:#1e2b24;color:#fff;border:0;border-radius:6px;padding:13px 34px;font-size:16px;font-weight:600;cursor:pointer}
-button:hover{background:#2c4034}
-@media(max-width:480px){.card{padding:22px 18px 28px}h1{font-size:23px}button{width:100%}}
+button{width:100%;margin-top:26px;padding:16px;border:0;border-radius:999px;cursor:pointer;font-family:inherit;font-size:16px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#fff;
+background:linear-gradient(135deg,#d4af5a,#a97f1e);box-shadow:0 14px 30px rgba(169,127,30,.38);transition:transform .15s ease,box-shadow .15s ease}
+button:hover{transform:translateY(-1px);box-shadow:0 18px 36px rgba(169,127,30,.45)}
+button:disabled{opacity:.65;cursor:wait;transform:none}
+.note{margin:14px 0 0;text-align:center;font-size:13px;color:var(--muted);font-weight:300}
+.thanks{display:none;text-align:center;padding:26px 6px 10px}
+.thanks.show{display:block}
+.thanks .tick{width:64px;height:64px;margin:0 auto 16px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:30px;color:#fff;background:linear-gradient(135deg,#d4af5a,#a97f1e);box-shadow:0 14px 30px rgba(169,127,30,.38)}
+.thanks h2{font-family:'Cormorant Garamond',serif;font-size:30px;margin:0 0 8px}
+.thanks p{margin:0 0 22px;color:var(--muted);font-weight:300}
+.wa{display:inline-block;padding:13px 30px;border:1px solid var(--gold);border-radius:999px;color:#8a6d1f;text-decoration:none;font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:14px;background:#fffdf6}
+.wa:hover{background:#f7ecd2}
+@media(max-width:480px){body{padding:14px 10px 30px}.strip{height:104px}.brand .name{font-size:26px}.body{padding:18px 18px 24px}h1{font-size:27px}fieldset{margin-top:16px}.opt span{padding:11px 6px;font-size:14.5px}}
 </style>
 <!-- Google Ads conversion tracking (WhatsApp clicks) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18376331658"></script>
@@ -47,29 +78,36 @@ document.addEventListener('click', function(e){
 </head>
 <body>
 <main class="card">
-<h1>Aura Bliss Spa — Booking Form</h1>
-<p class="sub">Fill in the form and tap Submit to confirm on WhatsApp. Your details stay 100% confidential.</p>
-<p class="sub"><span class="req">*</span> Required</p>
+<div class="strip"><img src="/images/full-body-massage-dubai.webp" alt="Luxury full body massage in Dubai at Aura Bliss Spa">
+<div class="brand"><div class="name">Aura Bliss Spa</div><div class="tag">Home Massage · Dubai</div></div></div>
+<div class="body">
+<h1>Booking Form</h1>
+<div class="rule"></div>
+<p class="sub">Fill in the form and we will contact you on WhatsApp shortly.<br>Your details stay 100% confidential.</p>
 
 <form id="booking-form" novalidate>
 <fieldset>
 <legend>I am <span class="req">*</span></legend>
-<label class="opt"><input type="radio" name="gender" value="Female"> Female</label>
-<label class="opt"><input type="radio" name="gender" value="Male"> Male</label>
+<div class="opts">
+<label class="opt"><input type="radio" name="gender" value="Female"><span>Female</span></label>
+<label class="opt"><input type="radio" name="gender" value="Male"><span>Male</span></label>
+</div>
 <p class="err" id="err-gender">Please select an option.</p>
 </fieldset>
 
 <fieldset>
 <legend>I want <span class="req">*</span></legend>
-<label class="opt"><input type="radio" name="therapist" value="Male Therapist"> Male Therapist</label>
-<label class="opt"><input type="radio" name="therapist" value="Female Therapist"> Female Therapist</label>
+<div class="opts">
+<label class="opt"><input type="radio" name="therapist" value="Male Therapist"><span>Male Therapist</span></label>
+<label class="opt"><input type="radio" name="therapist" value="Female Therapist"><span>Female Therapist</span></label>
+</div>
 <p class="err" id="err-therapist">Please select an option.</p>
 </fieldset>
 
 <fieldset>
-<p class="q"><label for="area">My area <span class="req">*</span></label></p>
+<legend><label for="area">My area <span class="req">*</span></label></legend>
 <select id="area" name="area">
-<option value="" selected>Select your area</option>
+<option value="" selected>Select your area in Dubai</option>
 <option>Palm Jumeirah</option>
 <option>Downtown Dubai</option>
 <option>Business Bay</option>
@@ -90,50 +128,67 @@ document.addEventListener('click', function(e){
 
 <fieldset>
 <legend>Book at <span class="req">*</span></legend>
-<label class="opt"><input type="radio" name="place" value="Home"> Home</label>
-<label class="opt"><input type="radio" name="place" value="Hotel"> Hotel</label>
-<label class="opt"><input type="radio" name="place" value="Centre"> Centre</label>
+<div class="opts three">
+<label class="opt"><input type="radio" name="place" value="At my home"><span>Home</span></label>
+<label class="opt"><input type="radio" name="place" value="At my hotel"><span>Hotel</span></label>
+<label class="opt"><input type="radio" name="place" value="At your massage center"><span>Centre</span></label>
+</div>
 <p class="err" id="err-place">Please select an option.</p>
 </fieldset>
 
 <fieldset>
-<p class="q"><label for="whatsapp">Your WhatsApp number <span class="req">*</span></label></p>
+<legend><label for="whatsapp">Your WhatsApp number <span class="req">*</span></label></legend>
 <input type="tel" id="whatsapp" name="whatsapp" placeholder="+971 5X XXX XXXX" autocomplete="tel" inputmode="tel">
 <p class="err" id="err-whatsapp">Please enter a valid WhatsApp number.</p>
 </fieldset>
 
-<button type="submit">Submit</button>
+<button type="submit" id="submit-btn">Submit Booking</button>
+<p class="note">Open 24/7 · We confirm availability and final price on WhatsApp.</p>
 </form>
-</main>
 
+<div class="thanks" id="thanks">
+<div class="tick">&#10003;</div>
+<h2>Thank You</h2>
+<p>Your booking request has been received.<br>We will contact you on WhatsApp shortly.</p>
+<a class="wa" href="https://wa.me/966544829314?text=Hi%20Aura%20Bliss%20Spa%2C%20I%20just%20submitted%20the%20booking%20form." rel="noopener">Chat on WhatsApp Now</a>
+</div>
+</div>
+</main>
 <script>
 (function(){
-var f=document.getElementById('booking-form');
-function val(name){var el=f.querySelector('input[name="'+name+'"]:checked');return el?el.value:'';}
-function showErr(id,bad){document.getElementById(id).classList.toggle('show',bad);return !bad;}
-f.addEventListener('submit',function(e){
+var form=document.getElementById('booking-form');
+var btn=document.getElementById('submit-btn');
+function val(name){var el=form.querySelector('input[name="'+name+'"]:checked');return el?el.value:'';}
+function showErr(id,on){document.getElementById(id).classList.toggle('show',!!on);return !on;}
+form.addEventListener('submit',function(e){
   e.preventDefault();
   var gender=val('gender'),therapist=val('therapist'),place=val('place');
   var area=document.getElementById('area').value;
-  var number=document.getElementById('whatsapp').value.trim();
-  var digits=number.replace(/\D/g,'');
+  var whatsapp=document.getElementById('whatsapp').value.trim();
+  var digits=whatsapp.replace(/\D/g,'');
   var ok=true;
   ok=showErr('err-gender',!gender)&&ok;
   ok=showErr('err-therapist',!therapist)&&ok;
   ok=showErr('err-area',!area)&&ok;
   ok=showErr('err-place',!place)&&ok;
   ok=showErr('err-whatsapp',digits.length<7)&&ok;
-  if(!ok){
-    var first=f.querySelector('.err.show');
-    if(first)first.scrollIntoView({behavior:'smooth',block:'center'});
-    return;
+  if(!ok)return;
+  btn.disabled=true;btn.textContent='Sending…';
+  var data=new URLSearchParams();
+  data.append('entry.669411704',gender);
+  data.append('entry.1450590400',therapist);
+  data.append('entry.1510625951',area);
+  data.append('entry.1889146866',place);
+  data.append('entry.300273139',whatsapp);
+  fetch('https://docs.google.com/forms/d/e/1FAIpQLSe-aYMaUh-NR_zaHz8kiI0BOt8ydVLlcraqJwcjIkX6udOdLw/formResponse',{
+    method:'POST',mode:'no-cors',body:data
+  }).then(done).catch(done);
+  function done(){
+    form.style.display='none';
+    document.querySelector('.sub').style.display='none';
+    document.getElementById('thanks').classList.add('show');
+    window.scrollTo({top:0,behavior:'smooth'});
   }
-  var m='Hello Aura Bliss Spa, I want to book a massage. I am: '+gender+'. Therapist: '+therapist+'. Area: '+area+'. Book at: '+place+'. My WhatsApp number: '+number+'.';
-  var a=document.createElement('a');
-  a.href='https://wa.me/966544829314?text='+encodeURIComponent(m);
-  a.rel='noopener';
-  document.body.appendChild(a);
-  a.click();
 });
 })();
 </script>
