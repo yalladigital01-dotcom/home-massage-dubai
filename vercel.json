@@ -1,6 +1,218 @@
 {
   "cleanUrls": true,
   "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/category/خدمة-مساج-منزلية-في-الشارقة",
+      "destination": "/ar/home-massage-sharjah/",
+      "permanent": true
+    },
+    {
+      "source": "/category/خدمة-مساج-منزلية-في-الشارقة/",
+      "destination": "/ar/home-massage-sharjah/",
+      "permanent": true
+    },
+    {
+      "source": "/مساج-منزلى-فى-العين",
+      "destination": "/ar/home-massage-al-ain/",
+      "permanent": true
+    },
+    {
+      "source": "/مساج-منزلى-فى-العين/",
+      "destination": "/ar/home-massage-al-ain/",
+      "permanent": true
+    },
+    {
+      "source": "/category/سبا-مساج-العين",
+      "destination": "/ar/home-massage-al-ain/",
+      "permanent": true
+    },
+    {
+      "source": "/category/سبا-مساج-العين/",
+      "destination": "/ar/home-massage-al-ain/",
+      "permanent": true
+    },
+    {
+      "source": "/category/مركز-تدليك-العين",
+      "destination": "/ar/home-massage-al-ain/",
+      "permanent": true
+    },
+    {
+      "source": "/category/مركز-تدليك-العين/",
+      "destination": "/ar/home-massage-al-ain/",
+      "permanent": true
+    },
+    {
+      "source": "/tag/مركز-ارجنت-للمساج-في-العين",
+      "destination": "/ar/home-massage-al-ain/",
+      "permanent": true
+    },
+    {
+      "source": "/tag/مركز-ارجنت-للمساج-في-العين/",
+      "destination": "/ar/home-massage-al-ain/",
+      "permanent": true
+    },
+    {
+      "source": "/category/مراكز-المساج-دبي",
+      "destination": "/ar/home-massage-dubai/",
+      "permanent": true
+    },
+    {
+      "source": "/category/مراكز-المساج-دبي/",
+      "destination": "/ar/home-massage-dubai/",
+      "permanent": true
+    },
+    {
+      "source": "/category/تويتر-مساج-ديرة",
+      "destination": "/ar/home-massage-dubai/",
+      "permanent": true
+    },
+    {
+      "source": "/category/تويتر-مساج-ديرة/",
+      "destination": "/ar/home-massage-dubai/",
+      "permanent": true
+    },
+    {
+      "source": "/services",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/services/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blogs",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/contact",
+      "destination": "/book/",
+      "permanent": true
+    },
+    {
+      "source": "/contact/",
+      "destination": "/book/",
+      "permanent": true
+    },
+    {
+      "source": "/contact-us",
+      "destination": "/book/",
+      "permanent": true
+    },
+    {
+      "source": "/contact-us/",
+      "destination": "/book/",
+      "permanent": true
+    },
+    {
+      "source": "/about-us",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/about-us/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/about",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/about/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/terms-and-conditions",
+      "destination": "/terms/",
+      "permanent": true
+    },
+    {
+      "source": "/terms-and-conditions/",
+      "destination": "/terms/",
+      "permanent": true
+    },
+    {
+      "source": "/massage-service-in-dubai",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/massage-service-in-dubai/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/feed",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/feed/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/category/:path*",
+      "destination": "/ar/",
+      "permanent": true
+    },
+    {
+      "source": "/tag/:path*",
+      "destination": "/ar/",
+      "permanent": true
+    },
+    {
+      "source": "/author/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/index.php/:path*",
+      "destination": "/ar/",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/wp-admin/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/wp-includes/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/flat/:path*",
+      "destination": "/ar/",
+      "permanent": true
+    }
+  ],
   "headers": [
     {
       "source": "/styles.css",
