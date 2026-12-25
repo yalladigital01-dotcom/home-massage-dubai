@@ -3,214 +3,184 @@
   "trailingSlash": true,
   "redirects": [
     {
-      "source": "/category/خدمة-مساج-منزلية-في-الشارقة",
+      "source": "/(.*%D8%A7%D9%84%D8%B4%D8%A7%D8%B1%D9%82%D8%A9.*)",
       "destination": "/ar/home-massage-sharjah/",
-      "permanent": true
+      "statusCode": 301
     },
     {
-      "source": "/category/خدمة-مساج-منزلية-في-الشارقة/",
+      "source": "/(.*الشارقة.*)",
       "destination": "/ar/home-massage-sharjah/",
-      "permanent": true
+      "statusCode": 301
     },
     {
-      "source": "/مساج-منزلى-فى-العين",
+      "source": "/(.*%D8%A7%D9%84%D8%B9%D9%8A%D9%86.*)",
       "destination": "/ar/home-massage-al-ain/",
-      "permanent": true
+      "statusCode": 301
     },
     {
-      "source": "/مساج-منزلى-فى-العين/",
+      "source": "/(.*العين.*)",
       "destination": "/ar/home-massage-al-ain/",
-      "permanent": true
+      "statusCode": 301
     },
     {
-      "source": "/category/سبا-مساج-العين",
-      "destination": "/ar/home-massage-al-ain/",
-      "permanent": true
-    },
-    {
-      "source": "/category/سبا-مساج-العين/",
-      "destination": "/ar/home-massage-al-ain/",
-      "permanent": true
-    },
-    {
-      "source": "/category/مركز-تدليك-العين",
-      "destination": "/ar/home-massage-al-ain/",
-      "permanent": true
-    },
-    {
-      "source": "/category/مركز-تدليك-العين/",
-      "destination": "/ar/home-massage-al-ain/",
-      "permanent": true
-    },
-    {
-      "source": "/tag/مركز-ارجنت-للمساج-في-العين",
-      "destination": "/ar/home-massage-al-ain/",
-      "permanent": true
-    },
-    {
-      "source": "/tag/مركز-ارجنت-للمساج-في-العين/",
-      "destination": "/ar/home-massage-al-ain/",
-      "permanent": true
-    },
-    {
-      "source": "/category/مراكز-المساج-دبي",
+      "source": "/(.*%D8%AF%D8%A8%D9%8A.*)",
       "destination": "/ar/home-massage-dubai/",
-      "permanent": true
+      "statusCode": 301
     },
     {
-      "source": "/category/مراكز-المساج-دبي/",
+      "source": "/(.*دبي.*)",
       "destination": "/ar/home-massage-dubai/",
-      "permanent": true
+      "statusCode": 301
     },
     {
-      "source": "/category/تويتر-مساج-ديرة",
+      "source": "/(.*%D8%AF%D9%8A%D8%B1%D8%A9.*)",
       "destination": "/ar/home-massage-dubai/",
-      "permanent": true
+      "statusCode": 301
     },
     {
-      "source": "/category/تويتر-مساج-ديرة/",
+      "source": "/(.*ديرة.*)",
       "destination": "/ar/home-massage-dubai/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/services",
       "destination": "/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/services/",
       "destination": "/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/blogs",
       "destination": "/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/blogs/",
       "destination": "/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/blog",
       "destination": "/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/blog/",
       "destination": "/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/contact",
       "destination": "/book/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/contact/",
       "destination": "/book/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/contact-us",
       "destination": "/book/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/contact-us/",
       "destination": "/book/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/about-us",
       "destination": "/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/about-us/",
       "destination": "/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/about",
       "destination": "/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/about/",
       "destination": "/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/terms-and-conditions",
       "destination": "/terms/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/terms-and-conditions/",
       "destination": "/terms/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/massage-service-in-dubai",
       "destination": "/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/massage-service-in-dubai/",
       "destination": "/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/feed",
       "destination": "/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/feed/",
       "destination": "/",
-      "permanent": true
+      "statusCode": 301
     },
     {
-      "source": "/category/:path*",
+      "source": "/category/(.*)",
       "destination": "/ar/",
-      "permanent": true
+      "statusCode": 301
     },
     {
-      "source": "/tag/:path*",
+      "source": "/tag/(.*)",
       "destination": "/ar/",
-      "permanent": true
+      "statusCode": 301
     },
     {
-      "source": "/author/:path*",
+      "source": "/author/(.*)",
       "destination": "/",
-      "permanent": true
+      "statusCode": 301
     },
     {
-      "source": "/index.php/:path*",
+      "source": "/index.php/(.*)",
       "destination": "/ar/",
-      "permanent": true
+      "statusCode": 301
     },
     {
-      "source": "/wp-content/:path*",
+      "source": "/wp-content/(.*)",
       "destination": "/",
-      "permanent": true
+      "statusCode": 301
     },
     {
-      "source": "/wp-admin/:path*",
+      "source": "/wp-admin/(.*)",
       "destination": "/",
-      "permanent": true
+      "statusCode": 301
     },
     {
-      "source": "/wp-includes/:path*",
+      "source": "/wp-includes/(.*)",
       "destination": "/",
-      "permanent": true
+      "statusCode": 301
     },
     {
-      "source": "/flat/:path*",
+      "source": "/flat/(.*)",
       "destination": "/ar/",
-      "permanent": true
+      "statusCode": 301
     }
   ],
   "headers": [
