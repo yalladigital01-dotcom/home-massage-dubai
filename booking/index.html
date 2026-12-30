@@ -83,7 +83,7 @@ document.addEventListener('click', function(e){
 <div class="body">
 <h1>Booking Form</h1>
 <div class="rule"></div>
-<p class="sub">Fill in the form and we will contact you on WhatsApp shortly.<br>Your details stay 100% confidential.</p>
+<p class="sub">Fill in the form, tap Submit Booking, and your details will open in WhatsApp ready to send.<br>Your details stay 100% confidential.</p>
 
 <form id="booking-form" novalidate>
 <fieldset>
@@ -150,7 +150,7 @@ document.addEventListener('click', function(e){
 <div class="tick">&#10003;</div>
 <h2>Thank You</h2>
 <p>Your booking request has been received.<br>We will contact you on WhatsApp shortly.</p>
-<a class="wa" href="https://wa.me/966544829314?text=Hi%20Aura%20Bliss%20Spa%2C%20I%20just%20submitted%20the%20booking%20form." rel="noopener">Chat on WhatsApp Now</a>
+<a class="wa" id="wa-fallback" href="https://wa.me/966544829314" rel="noopener">Send on WhatsApp Now</a>
 </div>
 </div>
 </main>
@@ -180,15 +180,29 @@ form.addEventListener('submit',function(e){
   data.append('entry.1510625951',area);
   data.append('entry.1889146866',place);
   data.append('entry.300273139',whatsapp);
-  fetch('https://docs.google.com/forms/d/e/1FAIpQLSe-aYMaUh-NR_zaHz8kiI0BOt8ydVLlcraqJwcjIkX6udOdLw/formResponse',{
-    method:'POST',mode:'no-cors',body:data
-  }).then(done).catch(done);
-  function done(){
-    form.style.display='none';
-    document.querySelector('.sub').style.display='none';
-    document.getElementById('thanks').classList.add('show');
-    window.scrollTo({top:0,behavior:'smooth'});
-  }
+  var msg='Hello Aura Bliss Spa, I want to book a massage.\n'
+    +'I am: '+gender+'\n'
+    +'Therapist: '+therapist+'\n'
+    +'Area: '+area+'\n'
+    +'Book at: '+place+'\n'
+    +'My WhatsApp number: '+whatsapp;
+  var waUrl='https://wa.me/966544829314?text='+encodeURIComponent(msg);
+  document.getElementById('wa-fallback').href=waUrl;
+  // 1) Google Form submit (email notification to owner), keepalive so it
+  //    completes even while the page moves to WhatsApp.
+  try{
+    fetch('https://docs.google.com/forms/d/e/1FAIpQLSe-aYMaUh-NR_zaHz8kiI0BOt8ydVLlcraqJwcjIkX6udOdLw/formResponse',{
+      method:'POST',mode:'no-cors',body:data,keepalive:true
+    }).catch(function(){});
+  }catch(err){}
+  // 2) Same one button: open WhatsApp with all client details prefilled.
+  //    Short delay lets the Google Form request leave first; thanks screen
+  //    with the same WhatsApp link stays as fallback if redirect is blocked.
+  form.style.display='none';
+  document.querySelector('.sub').style.display='none';
+  document.getElementById('thanks').classList.add('show');
+  window.scrollTo({top:0,behavior:'smooth'});
+  setTimeout(function(){window.location.href=waUrl;},700);
 });
 })();
 </script>
