@@ -181,6 +181,86 @@
       "source": "/flat/(.*)",
       "destination": "/ar/",
       "statusCode": 301
+    },
+    {
+      "source": "/male-to-female-massage-jvc",
+      "destination": "/ladies-massage-jvc/",
+      "statusCode": 301
+    },
+    {
+      "source": "/male-to-female-massage-jvc/",
+      "destination": "/ladies-massage-jvc/",
+      "statusCode": 301
+    },
+    {
+      "source": "/male-to-female-massage-al-barsha",
+      "destination": "/ladies-massage-al-barsha/",
+      "statusCode": 301
+    },
+    {
+      "source": "/male-to-female-massage-al-barsha/",
+      "destination": "/ladies-massage-al-barsha/",
+      "statusCode": 301
+    },
+    {
+      "source": "/male-to-female-massage-arjan",
+      "destination": "/ladies-massage-arjan/",
+      "statusCode": 301
+    },
+    {
+      "source": "/male-to-female-massage-arjan/",
+      "destination": "/ladies-massage-arjan/",
+      "statusCode": 301
+    },
+    {
+      "source": "/male-to-female-massage-barsha-heights",
+      "destination": "/ladies-massage-barsha-heights/",
+      "statusCode": 301
+    },
+    {
+      "source": "/male-to-female-massage-barsha-heights/",
+      "destination": "/ladies-massage-barsha-heights/",
+      "statusCode": 301
+    },
+    {
+      "source": "/male-to-female-massage-dubai-sports-city",
+      "destination": "/ladies-massage-dubai-sports-city/",
+      "statusCode": 301
+    },
+    {
+      "source": "/male-to-female-massage-dubai-sports-city/",
+      "destination": "/ladies-massage-dubai-sports-city/",
+      "statusCode": 301
+    },
+    {
+      "source": "/male-to-female-massage-dubai-hills",
+      "destination": "/ladies-massage-dubai-hills/",
+      "statusCode": 301
+    },
+    {
+      "source": "/male-to-female-massage-dubai-hills/",
+      "destination": "/ladies-massage-dubai-hills/",
+      "statusCode": 301
+    },
+    {
+      "source": "/male-to-female-massage-arabian-ranches",
+      "destination": "/ladies-massage-arabian-ranches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/male-to-female-massage-arabian-ranches/",
+      "destination": "/ladies-massage-arabian-ranches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/male-to-female-massage-mirdif",
+      "destination": "/ladies-massage-mirdif/",
+      "statusCode": 301
+    },
+    {
+      "source": "/male-to-female-massage-mirdif/",
+      "destination": "/ladies-massage-mirdif/",
+      "statusCode": 301
     }
   ],
   "headers": [
