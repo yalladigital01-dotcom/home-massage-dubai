@@ -261,6 +261,26 @@
       "source": "/male-to-female-massage-mirdif/",
       "destination": "/ladies-massage-mirdif/",
       "statusCode": 301
+    },
+    {
+      "source": "/massage-jvc",
+      "destination": "/massage-jumeirah-village-circle/",
+      "statusCode": 301
+    },
+    {
+      "source": "/massage-jvc/",
+      "destination": "/massage-jumeirah-village-circle/",
+      "statusCode": 301
+    },
+    {
+      "source": "/ladies-reflexology-massage-dubai",
+      "destination": "/ladies-reflexology-dubai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/ladies-reflexology-massage-dubai/",
+      "destination": "/ladies-reflexology-dubai/",
+      "statusCode": 301
     }
   ],
   "headers": [
